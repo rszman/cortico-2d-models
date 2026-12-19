@@ -142,7 +142,7 @@ for (const filename of sourceFiles) {
 
 const catalog = {
   schema: 1,
-  title: '2D 形象模型库',
+  title: '2D 形象模型拓展库',
   updatedAt: release.catalogUpdatedAt || new Date().toISOString(),
   characters,
 };

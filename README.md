@@ -1,6 +1,6 @@
-# 2D 形象模型库 · 模型数据
+# 2D 形象模型拓展库 · 模型数据
 
-这是 [Coopanion](https://github.com/Pal-AI-Lab) 的「2D 形象模型库」扩展使用的公开模型数据仓库。
+这是 [Coopanion](https://github.com/Pal-AI-Lab) 的「2D 形象模型拓展库」扩展使用的公开模型数据仓库。
 
 **English** summary: public model catalog and GitHub Releases assets for the `cortico-world-figure-library` Coopanion extension. The extension reads `catalog.json` from the latest GitHub Release and downloads the 2D figure main packs on demand.
 
@@ -10,7 +10,7 @@
   `https://github.com/rszman/cortico-2d-models/releases/latest/download/catalog.json`
 - 目前首个模型：**疯狂米塔 / Crazy Mita**（Q 版 2D，主包 `figure.id = crazy-mita`，版本 `1.3.2`）
   - 服装/形态分支：**伪装 / Disguise**（主包内分支，不是单独下载项）
-  - 主包下载后由「2D 形象模型库」校验 SHA-256 并安装到 Coopanion 的 `figures` 目录
+  - 主包下载后由「2D 形象模型拓展库」校验 SHA-256 并安装到 Coopanion 的 `figures` 目录
   - 安装后请在 Coopanion 的「装扮」里手动选择形象和分支
 
 ## 目录结构 / Layout
