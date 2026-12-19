@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "title": "2D 形象模型库",
-  "updatedAt": "2026-12-20T00:00:00.000Z",
+  "updatedAt": "2026-12-19T21:15:00.000Z",
   "characters": [
     {
       "id": "crazy-mita",
@@ -32,7 +32,11 @@
             "id": "crazy-mita",
             "version": "1.3.2",
             "archive": "https://github.com/rszman/cortico-2d-models/releases/download/v1.3.2/crazy-mita-1.3.2.zip",
-            "mirrors": [],
+            "mirrors": [
+              "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/crazy-mita-1.3.2.zip",
+              "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/packs/crazy-mita-1.3.2.zip",
+              "https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/crazy-mita-1.3.2.zip"
+            ],
             "sha256": "4036e13d0144fabce2e6f38adfa582bb5d6d9fc5ccddcfbaaec505997fc45cb3",
             "bytes": 9226489,
             "changelog": [
@@ -89,11 +93,21 @@
                 "en": "The everyday terracotta off-the-shoulder sweater and blue pleated skirt look."
               },
               "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v1.3.2/crazy-mita-disguise-preview.png",
+              "previewMirrors": [
+                "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/crazy-mita/branch-form-disguise.png",
+                "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/media/crazy-mita/branch-form-disguise.png",
+                "https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/crazy-mita/branch-form-disguise.png"
+              ],
               "axis": "form",
               "option": "disguise"
             }
           ]
         }
+      ],
+      "coverMirrors": [
+        "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/crazy-mita/cover.png",
+        "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/media/crazy-mita/cover.png",
+        "https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/crazy-mita/cover.png"
       ]
     }
   ]

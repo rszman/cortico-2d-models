@@ -13,11 +13,29 @@ const release = JSON.parse(readFileSync(path.join(ROOT, 'release.json'), 'utf8')
 const baseUrl = String(process.env.RELEASE_BASE_URL || release.baseUrl || '').replace(/\/?$/, '/');
 const tag = process.env.RELEASE_TAG || release.releaseTag;
 const repository = process.env.RELEASE_REPOSITORY || release.repository;
+const defaultBranch = release.defaultBranch || 'main';
 
 if (!baseUrl || !repository || !tag) throw new Error('release.json 缺少 repository / releaseTag / baseUrl。');
 
 function assetUrl(assetName) {
   return `${baseUrl}${encodeURIComponent(assetName)}`;
+}
+
+function encodedPath(rel) {
+  return rel.split('/').map(encodeURIComponent).join('/');
+}
+
+/** Mirrors for a repository file, used when GitHub cannot be reached directly. */
+function fileMirrors(rel) {
+  return [
+    `https://ghproxy.net/${rawFileUrl(rel)}`,
+    `https://cdn.jsdelivr.net/gh/${repository}@${defaultBranch}/${encodedPath(rel)}`,
+    rawFileUrl(rel),
+  ];
+}
+
+function rawFileUrl(rel) {
+  return `https://raw.githubusercontent.com/${repository}/${defaultBranch}/${encodedPath(rel)}`;
 }
 
 function fileFor(rel) {
@@ -59,8 +77,10 @@ for (const filename of sourceFiles) {
   seenCharacters.add(character.id);
 
   if (character.cover) {
-    const asset = registerAsset(character.cover, `${character.id}-cover${path.extname(character.cover)}`);
+    const coverPath = character.cover;
+    const asset = registerAsset(coverPath, `${character.id}-cover${path.extname(coverPath)}`);
     character.cover = asset.url;
+    character.coverMirrors = fileMirrors(coverPath);
   }
 
   for (const model of character.models || []) {
@@ -72,17 +92,19 @@ for (const filename of sourceFiles) {
     if (!figure) throw new Error(`${modelKey}: 缺少 figure`);
     if (seenFigures.has(figure.id)) throw new Error(`figure.id 重复：${figure.id}`);
     seenFigures.add(figure.id);
-    const pack = urlForAsset(figure.pack, figure.archiveAsset || path.basename(figure.pack));
+    const packPath = figure.pack;
+    const pack = urlForAsset(packPath, figure.archiveAsset || path.basename(packPath));
     if (assetMap.has(pack.assetName)) throw new Error(`资产名重复：${pack.assetName}`);
     assetMap.set(pack.assetName, pack);
     for (const mirror of figure.mirrors || []) {
       if (typeof mirror !== 'string' || !/^https?:\/\//.test(mirror)) throw new Error(`${modelKey}: 镜像地址无效`);
     }
+    const mirrors = [...new Set([...fileMirrors(packPath), ...(figure.mirrors || [])])];
     const archivedFigure = {
       id: figure.id,
       version: figure.version,
       archive: pack.url,
-      mirrors: figure.mirrors || [],
+      mirrors,
       sha256: pack.sha256,
       bytes: pack.bytes,
       changelog: figure.changelog || [],
@@ -101,7 +123,7 @@ for (const filename of sourceFiles) {
         id: branch.id,
         name: branch.name,
         ...(branch.description ? { description: branch.description } : {}),
-        ...(preview ? { preview } : {}),
+        ...(preview ? { preview, previewMirrors: fileMirrors(branch.preview) } : {}),
         ...(branch.axis ? { axis: branch.axis } : {}),
         ...(branch.option ? { option: branch.option } : {}),
       };

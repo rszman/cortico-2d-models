@@ -33,6 +33,13 @@
             "type": "string",
             "format": "uri"
           },
+          "coverMirrors": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            }
+          },
           "models": {
             "type": "array",
             "items": {
@@ -138,6 +145,13 @@
                       "preview": {
                         "type": "string",
                         "format": "uri"
+                      },
+                      "previewMirrors": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "format": "uri"
+                        }
                       },
                       "axis": {
                         "type": "string"

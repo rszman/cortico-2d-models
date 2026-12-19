@@ -39,16 +39,18 @@ tools/build-catalog.mjs   生成 catalog.json 和 release-assets.json
    - `model.figure.changelog`：按版本保存更新说明；扩展会展示当前版本说明。
    - `model.branches`：列出主包内分支，`axis` / `option` 对应主包的 axes/options。
    - `author` / `source` / `license` / `credits`：每个主包注明作者、来源和授权。
-3. 修改 `release.json` 的 `releaseTag` / `baseUrl` / `catalogUpdatedAt`。下载 URL 由发布基址和资产文件名生成。
+3. 修改 `release.json` 的 `releaseTag` / `baseUrl` / `defaultBranch` / `catalogUpdatedAt`。下载 URL 由发布基址和资产文件名生成。
 4. 运行：
 
    ```powershell
    node tools/build-catalog.mjs
    ```
 
-   会生成 `catalog.json` 和 `release-assets.json`。
+   会生成 `catalog.json` 和 `release-assets.json`。目录会自动生成 `figure.mirrors`、`coverMirrors`、`previewMirrors`：主地址仍是 GitHub Release 资产，备用地址包括 `ghproxy.net`、jsDelivr 和 raw.githubusercontent.com。下载主包仍会校验 SHA-256。
 5. 创建同名 GitHub Release（例如 `v1.4.0`），上传 `release-assets.json` 里列出的全部资产，包括 `catalog.json`、主包 zip 和预览图。
-6. 扩展默认读取 `releases/latest/download/catalog.json`；发布新 Release 后即可在扩展里「刷新目录」。扩展版本与模型版本相互独立。
+6. 扩展默认读取 `releases/latest/download/catalog.json`；主地址连不上时会尝试备用目录镜像，发布新 Release 后可在扩展里「刷新目录」。扩展版本与模型版本相互独立。
+
+> GitHub 直连在中国网络环境里可能不稳定。备用镜像来自第三方服务；主包下载始终校验 SHA-256，预览图只影响界面展示。镜像也不可用时，界面会退回文字占位图。
 
 ## 许可证与声明 / Licenses and notices
 
