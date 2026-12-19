@@ -82,6 +82,12 @@ for (const filename of sourceFiles) {
     character.cover = asset.url;
     character.coverMirrors = fileMirrors(coverPath);
   }
+  if (character.poster) {
+    const posterPath = character.poster;
+    const asset = registerAsset(posterPath, `${character.id}-poster${path.extname(posterPath)}`);
+    character.poster = asset.url;
+    character.posterMirrors = fileMirrors(posterPath);
+  }
 
   for (const model of character.models || []) {
     const modelKey = `${character.id}/${model.id}`;

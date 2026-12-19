@@ -40,6 +40,17 @@
               "format": "uri"
             }
           },
+          "poster": {
+            "type": "string",
+            "format": "uri"
+          },
+          "posterMirrors": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            }
+          },
           "models": {
             "type": "array",
             "items": {

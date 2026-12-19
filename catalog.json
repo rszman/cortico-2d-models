@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "title": "2D 形象模型库",
-  "updatedAt": "2026-12-19T21:15:00.000Z",
+  "updatedAt": "2026-12-19T21:45:00.000Z",
   "characters": [
     {
       "id": "crazy-mita",
@@ -17,6 +17,7 @@
         "en": "a chibi 2D form of Crazy Mita from MiSide (disguised form): long low dark-indigo twintails, an orange headband, two orange hairpins, pale-blue scrunchies and large violet-blue eyes; a terracotta off-the-shoulder cropped sweater with white neckline and cuff stripes, a red choker, a blue pleated mini skirt, terracotta thigh-highs and blue Mary Janes. She usually smiles sweetly, but hides a yandere madness and can break into a wide-eyed fanged grin; she can sit down on the ground to rest or doze off with her eyes closed."
       },
       "cover": "https://github.com/rszman/cortico-2d-models/releases/download/v1.3.2/crazy-mita-cover.png",
+      "poster": "https://github.com/rszman/cortico-2d-models/releases/download/v1.3.2/crazy-mita-poster.png",
       "models": [
         {
           "id": "standard-2d",
@@ -108,6 +109,11 @@
         "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/crazy-mita/cover.png",
         "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/media/crazy-mita/cover.png",
         "https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/crazy-mita/cover.png"
+      ],
+      "posterMirrors": [
+        "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/crazy-mita/poster.png",
+        "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/media/crazy-mita/poster.png",
+        "https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/crazy-mita/poster.png"
       ]
     }
   ]

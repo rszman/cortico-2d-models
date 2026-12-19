@@ -7,8 +7,8 @@
     {
       "assetName": "catalog.json",
       "path": "catalog.json",
-      "bytes": 6000,
-      "sha256": "089fe2cd3aef6a38175f847aff994427f568d68e182ff61bced5209417462676"
+      "bytes": 6466,
+      "sha256": "1fc3de79a3e3fb60db31567d575d319bffc96815430fd51f00a1b8331f0bf1f6"
     },
     {
       "assetName": "crazy-mita-1.3.2.zip",
@@ -27,6 +27,12 @@
       "path": "media/crazy-mita/branch-form-disguise.png",
       "bytes": 657638,
       "sha256": "4cadafd4845cc8665e6ad9c6ae4580342307666e7670a6402be7e3c0fb4a16cc"
+    },
+    {
+      "assetName": "crazy-mita-poster.png",
+      "path": "media/crazy-mita/poster.png",
+      "bytes": 1296327,
+      "sha256": "c3f54ade43f0da0a43d3e2fc6635781687eeb82ee4a389f2fb4d896a55466033"
     }
   ]
 }

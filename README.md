@@ -34,7 +34,7 @@ tools/build-catalog.mjs   生成 catalog.json 和 release-assets.json
 
 1. 将主包 zip 放进 `packs/`，将封面和分支预览放进 `media/`。
 2. 在 `sources/` 中新增或修改角色 JSON。关键字段：
-   - `character.cover`、`model.figure.pack`、`branch.preview`：相对仓库根目录的路径。
+   - `character.cover`、`character.poster`、`model.figure.pack`、`branch.preview`：相对仓库根目录的路径。`poster` 是可选的介绍页大幅海报，推荐 10:7 比例；不设置时扩展回退到 `cover`。
    - `model.figure.id` / `version`：必须与主包内 `figure.json` 一致。
    - `model.figure.changelog`：按版本保存更新说明；扩展会展示当前版本说明。
    - `model.branches`：列出主包内分支，`axis` / `option` 对应主包的 axes/options。
