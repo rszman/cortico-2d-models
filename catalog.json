@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "title": "2D 形象模型库",
+  "updatedAt": "2026-12-20T00:00:00.000Z",
+  "characters": [
+    {
+      "id": "crazy-mita",
+      "name": {
+        "zh": "疯狂米塔",
+        "zh-Hant": "瘋狂米塔",
+        "en": "Crazy Mita",
+        "ja": "クレイジーミタ",
+        "ko": "크레이지 미타"
+      },
+      "description": {
+        "zh": "《MiSide》中疯狂米塔的 Q 版 2D 形象（伪装形态）：深靛蓝长低双马尾，橙色发箍和两枚橙色发夹，淡蓝色发圈，蓝紫色大眼睛；橘红色露肩短毛衣，白色领边与袖口条纹，红色颈环，蓝色百褶短裙，橘红色过膝袜，蓝色玛丽珍鞋。平时笑得甜美，却藏着病娇的狂气，会露出尖牙疯笑；会坐到地上休息，也会闭眼打盹。",
+        "en": "a chibi 2D form of Crazy Mita from MiSide (disguised form): long low dark-indigo twintails, an orange headband, two orange hairpins, pale-blue scrunchies and large violet-blue eyes; a terracotta off-the-shoulder cropped sweater with white neckline and cuff stripes, a red choker, a blue pleated mini skirt, terracotta thigh-highs and blue Mary Janes. She usually smiles sweetly, but hides a yandere madness and can break into a wide-eyed fanged grin; she can sit down on the ground to rest or doze off with her eyes closed."
+      },
+      "cover": "https://github.com/rszman/cortico-2d-models/releases/download/v1.3.2/crazy-mita-cover.png",
+      "models": [
+        {
+          "id": "standard-2d",
+          "name": {
+            "zh": "Q 版 2D 主包",
+            "en": "Chibi 2D Main Pack"
+          },
+          "description": {
+            "zh": "一个 Q 版 2D 主包，包含「伪装」形态；多个表情和动作随主包一起提供。下载后在「装扮」里选择。",
+            "en": "One chibi 2D main pack with the Disguise form. Expressions and animations are included with the pack. Select it in Dressing after installing."
+          },
+          "figure": {
+            "id": "crazy-mita",
+            "version": "1.3.2",
+            "archive": "https://github.com/rszman/cortico-2d-models/releases/download/v1.3.2/crazy-mita-1.3.2.zip",
+            "mirrors": [],
+            "sha256": "4036e13d0144fabce2e6f38adfa582bb5d6d9fc5ccddcfbaaec505997fc45cb3",
+            "bytes": 9226489,
+            "changelog": [
+              {
+                "version": "1.3.2",
+                "date": "2026-12-20",
+                "notes": {
+                  "zh": "Q 版 2D 疯狂米塔（伪装形态）主包。包含「伪装」分支；修复走路时腿部接缝与大腿根部裁切，腰部和背部的贴合更稳定；包含多种表情和动作。",
+                  "en": "Chibi 2D Crazy Mita (Disguise) main pack. Includes the Disguise branch; fixes leg seams and thigh-root clipping while walking, and improves waist and back fit; expressions and animations are included."
+                }
+              }
+            ],
+            "author": "ruann & DeepSeek Harness",
+            "source": "https://github.com/rszman/cortico-2d-models",
+            "license": "非官方粉丝自制模型；角色与《MiSide》相关权利归 AIHASTO 所有",
+            "credits": [
+              {
+                "role": "角色原设 / MiSide",
+                "name": "AIHASTO"
+              },
+              {
+                "role": "桌宠形象包骨架与动画运行环境",
+                "name": "Pal-AI-Lab / Coopanion"
+              },
+              {
+                "role": "Q 版美术、表情与适配",
+                "name": "DeepSeek Harness"
+              }
+            ],
+            "name": {
+              "zh": "疯狂米塔",
+              "zh-Hant": "瘋狂米塔",
+              "en": "Crazy Mita",
+              "ja": "クレイジーミタ",
+              "ko": "크레이지 미타"
+            },
+            "description": {
+              "zh": "《MiSide》中疯狂米塔的 Q 版 2D 形象（伪装形态）主包。",
+              "en": "Chibi 2D Crazy Mita from MiSide, in the disguised form."
+            }
+          },
+          "branches": [
+            {
+              "id": "disguise",
+              "name": {
+                "zh": "伪装",
+                "zh-Hant": "偽裝",
+                "en": "Disguise",
+                "ja": "偽装",
+                "ko": "위장"
+              },
+              "description": {
+                "zh": "日常的橘红露肩毛衣与蓝色百褶裙造型。",
+                "en": "The everyday terracotta off-the-shoulder sweater and blue pleated skirt look."
+              },
+              "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v1.3.2/crazy-mita-disguise-preview.png",
+              "axis": "form",
+              "option": "disguise"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

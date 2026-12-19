@@ -1,0 +1,60 @@
+# 2D 形象模型库 · 模型数据
+
+这是 [Coopanion](https://github.com/Pal-AI-Lab) 的「2D 形象模型库」扩展使用的公开模型数据仓库。
+
+**English** summary: public model catalog and GitHub Releases assets for the `cortico-world-figure-library` Coopanion extension. The extension reads `catalog.json` from the latest GitHub Release and downloads the 2D figure main packs on demand.
+
+## 当前模型目录 / Current catalog
+
+- 扩展默认读取：
+  `https://github.com/rszman/cortico-2d-models/releases/latest/download/catalog.json`
+- 目前首个模型：**疯狂米塔 / Crazy Mita**（Q 版 2D，主包 `figure.id = crazy-mita`，版本 `1.3.2`）
+  - 服装/形态分支：**伪装 / Disguise**（主包内分支，不是单独下载项）
+  - 主包下载后由「2D 形象模型库」校验 SHA-256 并安装到 Coopanion 的 `figures` 目录
+  - 安装后请在 Coopanion 的「装扮」里手动选择形象和分支
+
+## 目录结构 / Layout
+
+```text
+catalog.json              发布用目录（由 tools/build-catalog.mjs 生成）
+catalog.schema.json       目录 JSON Schema
+release.json              当前 Release 标签、下载基址与目录更新时间
+release-assets.json       当前 Release 应上传的资产清单（生成）
+sources/                  每个角色一个源配置
+packs/                    各 2D 主包 zip
+media/                    人物封面与分支预览
+tools/build-catalog.mjs   生成 catalog.json 和 release-assets.json
+```
+
+## 主包与分支 / Main pack and branches
+
+一个 2D 形象只对应**一个主包**。服装、形态等分支保存在同一主包内，由主包的 `axes` / `presets` 提供；模型目录里的 `branches` 只是让扩展展示和说明这些分支。用户下载一次主包，安装后在 Coopanion 的「装扮」里切换分支。版本号必须随主包内容更新而递增。
+
+## 新增或更新模型 / Adding or updating a model
+
+1. 将主包 zip 放进 `packs/`，将封面和分支预览放进 `media/`。
+2. 在 `sources/` 中新增或修改角色 JSON。关键字段：
+   - `character.cover`、`model.figure.pack`、`branch.preview`：相对仓库根目录的路径。
+   - `model.figure.id` / `version`：必须与主包内 `figure.json` 一致。
+   - `model.figure.changelog`：按版本保存更新说明；扩展会展示当前版本说明。
+   - `model.branches`：列出主包内分支，`axis` / `option` 对应主包的 axes/options。
+   - `author` / `source` / `license` / `credits`：每个主包注明作者、来源和授权。
+3. 修改 `release.json` 的 `releaseTag` / `baseUrl` / `catalogUpdatedAt`。下载 URL 由发布基址和资产文件名生成。
+4. 运行：
+
+   ```powershell
+   node tools/build-catalog.mjs
+   ```
+
+   会生成 `catalog.json` 和 `release-assets.json`。
+5. 创建同名 GitHub Release（例如 `v1.4.0`），上传 `release-assets.json` 里列出的全部资产，包括 `catalog.json`、主包 zip 和预览图。
+6. 扩展默认读取 `releases/latest/download/catalog.json`；发布新 Release 后即可在扩展里「刷新目录」。扩展版本与模型版本相互独立。
+
+## 许可证与声明 / Licenses and notices
+
+- 各模型资产的作者、来源和许可由对应内容的 `sources/*.json` 与主包 `figure.json` 注明；主包内也有作者与许可说明。
+- 「疯狂米塔」/《MiSide》等角色与作品名称和形象的相关权利归其原权利方所有。本仓库和模型库中的粉丝模型不是官方产品，未获得原权利方认可或授权。
+- 请只上传你拥有相应权利或已获许可的模型与美术资源。如权利方要求下架，我们会移除对应资产。
+- 本仓库的脚本代码可按 MIT 许可证使用，但该许可不自动适用于 models/人物美术或主包内容。
+
+**English**: the model packages carry their own author, source and license metadata. Character names and designs belong to their original rights holders. Fan models here are unofficial and not endorsed by those rights holders. Tool scripts are MIT-licensed; that license does not automatically cover model art or pack contents.
