@@ -53,7 +53,7 @@ tools/build-catalog.mjs   生成 catalog.json 和 release-assets.json
 5. 创建同名 GitHub Release（例如 `v1.5.0`），上传 `release-assets.json` 里列出的全部资产，包括 `catalog.json`、主包 zip 和预览图。
 6. 扩展默认读取 `releases/latest/download/catalog.json`；主地址连不上时会尝试备用目录镜像，发布新 Release 后可在扩展里「刷新目录」。扩展版本与模型版本相互独立。
 
-> GitHub 直连在中国网络环境里可能不稳定。备用镜像来自第三方服务；主包下载始终校验 SHA-256，预览图只影响界面展示。镜像也不可用时，界面会退回文字占位图。
+> GitHub 直连在中国网络环境里可能不稳定。备用镜像来自第三方服务；主包下载始终校验 SHA-256，预览图只影响界面展示。扩展 0.1.7 起，已知角色的预览图会优先使用随扩展打包或本地缓存的版本；只有未缓存且网络不可用时才退回文字占位图。
 
 ## 许可证与声明 / Licenses and notices
 
