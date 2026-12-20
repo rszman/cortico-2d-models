@@ -1,14 +1,14 @@
 {
   "repository": "rszman/cortico-2d-models",
-  "releaseTag": "v1.5.0",
-  "baseUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v1.5.0/",
-  "catalogUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v1.5.0/catalog.json",
+  "releaseTag": "v1.6.0",
+  "baseUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/",
+  "catalogUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/catalog.json",
   "assets": [
     {
       "assetName": "catalog.json",
       "path": "catalog.json",
-      "bytes": 8676,
-      "sha256": "0a4a0047ca1960a7cb0f236bd7d7361210b4c1def82bb121872a2a0c0e4098b6"
+      "bytes": 15904,
+      "sha256": "f9ddaaf2694b8abaf1e1e9963607b79860721c92d511668ffd6c5aa5cab31a00"
     },
     {
       "assetName": "crazy-mita-1.5.0.zip",
@@ -33,6 +33,30 @@
       "path": "media/crazy-mita/poster.png",
       "bytes": 1012776,
       "sha256": "614f73b779dbc1b042b1f5f7a60195c143abfb3da8ab85b00625334f9d956295"
+    },
+    {
+      "assetName": "kind-mita-1.0.0.zip",
+      "path": "packs/kind-mita-1.0.0.zip",
+      "bytes": 7157184,
+      "sha256": "49e658038f91fcba4920c230b656de8c0b2298e85d982ff414985681a11f9fef"
+    },
+    {
+      "assetName": "kind-mita-cover.png",
+      "path": "media/kind-mita/cover.png",
+      "bytes": 36443,
+      "sha256": "67d6e3a79e32cd8e51c4d9f9acd9e7a80052009aabf45388d389a80581e74bef"
+    },
+    {
+      "assetName": "kind-mita-daily-preview.png",
+      "path": "media/kind-mita/branch-form-daily.png",
+      "bytes": 524539,
+      "sha256": "1016027d6405f0ab45d836d5586a75a49656d6ca76b827c2a2eee7bd809c65ba"
+    },
+    {
+      "assetName": "kind-mita-poster.png",
+      "path": "media/kind-mita/poster.png",
+      "bytes": 937979,
+      "sha256": "6be92278a7c595a4808805ea009239419b66d12246601e8d0151d9d5b65f4375"
     }
   ]
 }

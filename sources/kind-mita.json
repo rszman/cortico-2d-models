@@ -1,0 +1,96 @@
+{
+  "character": {
+    "id": "kind-mita",
+    "name": {
+      "zh": "善良米塔",
+      "zh-Hant": "善良米塔",
+      "en": "Kind Mita",
+      "ja": "優しいミタ",
+      "ko": "친절한 미타"
+    },
+    "description": {
+      "zh": "《MiSide》中善良米塔的 Q 版 2D 形象（日常形态）：蓝紫色过腰长直发，刘海一侧有两枚橙红色发夹，紫罗兰色大眼睛；红色露肩短款长袖毛衣、红色颈环、带两条白色饰边的蓝色百褶短裙、红色过膝袜、蓝色玛丽珍鞋。性格温柔、认真、善于思考，偶尔也会打趣；会坐到地上休息，也会闭眼打盹。正面站着时，长发分成左右两束并以中等幅度摆动；招手时会真正抬起手臂并摆手。",
+      "en": "A chibi 2D form of Kind Mita from MiSide (everyday outfit): long straight blue-violet hair past her waist, two orange-red hairpins on one side of her bangs, and large violet eyes; a red off-the-shoulder cropped long-sleeve sweater, a red choker, a blue pleated mini skirt with two white stripes near the hem, red thigh-high stockings and blue Mary Janes. She is gentle, serious, thoughtful and occasionally playful; she can sit down on the ground to rest or doze off with her eyes closed. While she stands facing forward, her long hair is split into two chains and sways with a moderate amplitude; when waving, she really raises her arm and waves."
+    },
+    "category": "mita",
+    "cover": "media/kind-mita/cover.png",
+    "poster": "media/kind-mita/poster.png",
+    "models": [
+      {
+        "id": "standard-2d",
+        "name": {
+          "zh": "Q 版 2D 主包",
+          "en": "Chibi 2D Main Pack"
+        },
+        "description": {
+          "zh": "一个 Q 版 2D 主包，包含「日常」形态；11 种表情、坐下/打盹和 3/4 行走等随主包一起提供。正面站姿的长发分为左右两束，每束 8 节局部骨骼，以中等幅度摆动；每侧手臂有肩、肘、腕 3 节局部骨骼，招手改用专用手绘帧，真正抬起手臂并摆手。下载后在「装扮」里选择。",
+          "en": "One chibi 2D main pack with the Everyday outfit. Eleven expressions, sitting / dozing and a 3/4 walk are included. While standing, the long hair is split into two eight-bone chains that sway with a moderate amplitude; each arm has three local bones (shoulder, elbow, wrist), and the wave uses dedicated painted frames to really raise and wave the arm. Select it in Dressing after installing."
+        },
+        "figure": {
+          "id": "kind-mita",
+          "version": "1.0.0",
+          "pack": "packs/kind-mita-1.0.0.zip",
+          "archiveAsset": "kind-mita-1.0.0.zip",
+          "mirrors": [],
+          "changelog": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-20",
+              "notes": {
+                "zh": "Q 版 2D 善良米塔（日常形态）主包。包含 11 种表情、坐姿与闭眼打盹、3/4 走路；正面站姿长发左右各 8 节局部骨骼、中等幅度摆动；每侧手臂 3 节局部骨骼，招手使用专用手绘帧。",
+                "en": "Chibi 2D Kind Mita (Everyday outfit) main pack. Includes eleven expressions, sitting and dozing, and the 3/4 walk; the standing long hair uses two eight-bone local chains with a moderate sway, each arm has three local bones, and the wave uses dedicated painted frames."
+              }
+            }
+          ],
+          "author": "ruann & DeepSeek Harness",
+          "source": "https://github.com/rszman/cortico-2d-models",
+          "license": "非官方粉丝自制模型；角色与《MiSide》相关权利归 AIHASTO 所有",
+          "credits": [
+            {
+              "role": "角色原设 / MiSide",
+              "name": "AIHASTO"
+            },
+            {
+              "role": "桌宠形象包骨架与动画运行环境",
+              "name": "Pal-AI-Lab / Coopanion"
+            },
+            {
+              "role": "Q 版美术、表情与适配",
+              "name": "DeepSeek Harness"
+            }
+          ],
+          "name": {
+            "zh": "善良米塔",
+            "zh-Hant": "善良米塔",
+            "en": "Kind Mita",
+            "ja": "優しいミタ",
+            "ko": "친절한 미타"
+          },
+          "description": {
+            "zh": "《MiSide》中善良米塔的 Q 版 2D 形象（日常形态）主包。",
+            "en": "Chibi 2D Kind Mita from MiSide, in the everyday outfit."
+          }
+        },
+        "branches": [
+          {
+            "id": "daily",
+            "name": {
+              "zh": "日常",
+              "zh-Hant": "日常",
+              "en": "Everyday",
+              "ja": "日常",
+              "ko": "일상"
+            },
+            "description": {
+              "zh": "红色露肩短毛衣、红色颈环、蓝色百褶短裙、红色过膝袜与蓝色玛丽珍鞋的日常造型。",
+              "en": "The everyday red off-the-shoulder cropped sweater, red choker, blue pleated skirt, red thigh-highs and blue Mary Janes look."
+            },
+            "preview": "media/kind-mita/branch-form-daily.png",
+            "axis": "form",
+            "option": "daily"
+          }
+        ]
+      }
+    ]
+  }
+}
