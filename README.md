@@ -8,9 +8,10 @@
 
 - 扩展默认读取：
   `https://github.com/rszman/cortico-2d-models/releases/latest/download/catalog.json`
-- 目前首个模型：**疯狂米塔 / Crazy Mita**（Q 版 2D，主包 `figure.id = crazy-mita`，版本 `1.4.0`）
+- 目前首个模型：**疯狂米塔 / Crazy Mita**（Q 版 2D，主包 `figure.id = crazy-mita`，版本 `1.5.0`）
   - 服装/形态分支：**伪装 / Disguise**（主包内分支，不是单独下载项）
   - 1.4.0 起正面站姿的双马尾带每侧 7 节局部骨架；坐姿、睡觉和 3/4 走路仍是原完整静态图
+  - 1.5.0 起正面站姿每侧手臂有肩、肘、腕 3 节局部骨骼；招手改用专用手绘帧，手臂会真正抬起并摆手，肩口由帧内衔接覆盖
   - 主包下载后由「2D 形象模型拓展库」校验 SHA-256 并安装到 Coopanion 的 `figures` 目录
   - 安装后请在 Coopanion 的「装扮」里手动选择形象和分支
   - 形象包本身没有 Windows 专用代码；Linux 用户需使用支持 Windows/Linux 的「2D 形象模型拓展库」0.1.5 或更新版本
@@ -49,7 +50,7 @@ tools/build-catalog.mjs   生成 catalog.json 和 release-assets.json
    ```
 
    会生成 `catalog.json` 和 `release-assets.json`。目录会自动生成 `figure.mirrors`、`coverMirrors`、`previewMirrors`：主地址仍是 GitHub Release 资产，备用地址包括 `ghproxy.net`、jsDelivr 和 raw.githubusercontent.com。下载主包仍会校验 SHA-256。
-5. 创建同名 GitHub Release（例如 `v1.4.0`），上传 `release-assets.json` 里列出的全部资产，包括 `catalog.json`、主包 zip 和预览图。
+5. 创建同名 GitHub Release（例如 `v1.5.0`），上传 `release-assets.json` 里列出的全部资产，包括 `catalog.json`、主包 zip 和预览图。
 6. 扩展默认读取 `releases/latest/download/catalog.json`；主地址连不上时会尝试备用目录镜像，发布新 Release 后可在扩展里「刷新目录」。扩展版本与模型版本相互独立。
 
 > GitHub 直连在中国网络环境里可能不稳定。备用镜像来自第三方服务；主包下载始终校验 SHA-256，预览图只影响界面展示。镜像也不可用时，界面会退回文字占位图。

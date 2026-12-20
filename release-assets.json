@@ -1,20 +1,20 @@
 {
   "repository": "rszman/cortico-2d-models",
-  "releaseTag": "v1.4.0",
-  "baseUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v1.4.0/",
-  "catalogUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v1.4.0/catalog.json",
+  "releaseTag": "v1.5.0",
+  "baseUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v1.5.0/",
+  "catalogUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v1.5.0/catalog.json",
   "assets": [
     {
       "assetName": "catalog.json",
       "path": "catalog.json",
-      "bytes": 7302,
-      "sha256": "3b8ba947de8ef7a1c2dd0114c145a5225f66cce7990e0bca50d431dd2c6b1046"
+      "bytes": 8449,
+      "sha256": "969ad8ffb945c2189b7954c99a39418210a482a8a4e7faf88e021ced57e8ba18"
     },
     {
-      "assetName": "crazy-mita-1.4.0.zip",
-      "path": "packs/crazy-mita-1.4.0.zip",
-      "bytes": 7936939,
-      "sha256": "0d2c222486e436b54d0480f331efe0ffc3423ee160d2212b6770f2b44bb0fdb0"
+      "assetName": "crazy-mita-1.5.0.zip",
+      "path": "packs/crazy-mita-1.5.0.zip",
+      "bytes": 8094512,
+      "sha256": "7f4cc771beffa6e18fb60744904a402785076d9d8bf1cfdbd13ab1b8f4f15453"
     },
     {
       "assetName": "crazy-mita-cover.png",

@@ -9,8 +9,8 @@
       "ko": "크레이지 미타"
     },
     "description": {
-      "zh": "《MiSide》中疯狂米塔的 Q 版 2D 形象（伪装形态）：深靛蓝长低双马尾，橙色发箍和两枚橙色发夹，淡蓝色发圈，蓝紫色大眼睛；橘红色露肩短毛衣，白色领边与袖口条纹，红色颈环，蓝色百褶短裙，橘红色过膝袜，蓝色玛丽珍鞋。平时笑得甜美，却藏着病娇的狂气，会露出尖牙疯笑；会坐到地上休息，也会闭眼打盹。正面站着时，双马尾会轻轻摆动。",
-      "en": "a chibi 2D form of Crazy Mita from MiSide (disguised form): long low dark-indigo twintails, an orange headband, two orange hairpins, pale-blue scrunchies and large violet-blue eyes; a terracotta off-the-shoulder cropped sweater with white neckline and cuff stripes, a red choker, a blue pleated mini skirt, terracotta thigh-highs and blue Mary Janes. She usually smiles sweetly, but hides a yandere madness and can break into a wide-eyed fanged grin; she can sit down on the ground to rest or doze off with her eyes closed. While she stands facing forward, her twintails sway gently."
+      "zh": "《MiSide》中疯狂米塔的 Q 版 2D 形象（伪装形态）：深靛蓝长低双马尾，橙色发箍和两枚橙色发夹，淡蓝色发圈，蓝紫色大眼睛；橘红色露肩短毛衣，白色领边与袖口条纹，红色颈环，蓝色百褶短裙，橘红色过膝袜，蓝色玛丽珍鞋。平时笑得甜美，却藏着病娇的狂气，会露出尖牙疯笑；会坐到地上休息，也会闭眼打盹。正面站着时，双马尾会轻轻摆动；招手时会真正抬起手臂并摆手。",
+      "en": "a chibi 2D form of Crazy Mita from MiSide (disguised form): long low dark-indigo twintails, an orange headband, two orange hairpins, pale-blue scrunchies and large violet-blue eyes; a terracotta off-the-shoulder cropped sweater with white neckline and cuff stripes, a red choker, a blue pleated mini skirt, terracotta thigh-highs and blue Mary Janes. She usually smiles sweetly, but hides a yandere madness and can break into a wide-eyed fanged grin; she can sit down on the ground to rest or doze off with her eyes closed. While she stands facing forward, her twintails sway gently; when waving, she really raises her arm and waves."
     },
     "cover": "media/crazy-mita/cover.png",
     "poster": "media/crazy-mita/poster.png",
@@ -22,16 +22,24 @@
           "en": "Chibi 2D Main Pack"
         },
         "description": {
-          "zh": "一个 Q 版 2D 主包，包含「伪装」形态；多个表情和动作随主包一起提供。1.4.0 起正面站姿的双马尾会用局部骨架摆动。下载后在「装扮」里选择。",
-          "en": "One chibi 2D main pack with the Disguise form. Expressions and animations are included; since 1.4.0 the twintails sway on a local skeleton while standing. Select it in Dressing after installing."
+          "zh": "一个 Q 版 2D 主包，包含「伪装」形态；多个表情和动作随主包一起提供。1.4.0 起正面站姿的双马尾会用局部骨架摆动；1.5.0 起每侧手臂有肩、肘、腕 3 节局部骨骼，招手改用专用手绘帧，真正抬起手臂并摆手。下载后在「装扮」里选择。",
+          "en": "One chibi 2D main pack with the Disguise form. Expressions and animations are included; since 1.4.0 the twintails sway on a local skeleton while standing, and since 1.5.0 each arm has three local bones (shoulder, elbow, wrist) while the wave really raises and waves the arm using dedicated painted frames. Select it in Dressing after installing."
         },
         "figure": {
           "id": "crazy-mita",
-          "version": "1.4.0",
-          "pack": "packs/crazy-mita-1.4.0.zip",
-          "archiveAsset": "crazy-mita-1.4.0.zip",
+          "version": "1.5.0",
+          "pack": "packs/crazy-mita-1.5.0.zip",
+          "archiveAsset": "crazy-mita-1.5.0.zip",
           "mirrors": [],
           "changelog": [
+            {
+              "version": "1.5.0",
+              "date": "2026-12-20",
+              "notes": {
+                "zh": "手臂与招手：正面站姿新增独立手臂层，每侧 3 节局部骨骼（肩/肘/腕）；招手改用专用手绘帧（下放→半抬→抬起 A/B），手臂真正抬起并摆手，肩口自然衔接、不再有断层；脸部、头发和躯干保持原图。",
+                "en": "Arms and wave: the standing art now has a separate arm layer with three local bones per arm (shoulder, elbow, wrist). The wave uses dedicated painted arm frames (down → half-raised → raised A/B), so the arm really rises and waves without a shoulder seam; face, hair and torso stay from the original art."
+              }
+            },
             {
               "version": "1.4.0",
               "date": "2026-12-20",
