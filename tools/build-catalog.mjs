@@ -61,6 +61,23 @@ function registerAsset(rel, assetName) {
   return info;
 }
 
+const categoriesDir = path.join(ROOT, 'categories');
+const categories = [];
+const categoryIds = new Set();
+if (existsSync(categoriesDir)) {
+  for (const filename of readdirSync(categoriesDir).filter((name) => name.endsWith('.json')).sort()) {
+    const category = JSON.parse(readFileSync(path.join(categoriesDir, filename), 'utf8'));
+    if (!category?.id) throw new Error(`${filename}: 缺少大类 id`);
+    if (categoryIds.has(category.id)) throw new Error(`大类 id 重复：${category.id}`);
+    const hasName = typeof category.name === 'string'
+      ? category.name.trim()
+      : category.name && typeof category.name === 'object' && Object.values(category.name).some((value) => typeof value === 'string' && value.trim());
+    if (!hasName) throw new Error(`${filename}: 缺少大类名称`);
+    categoryIds.add(category.id);
+    categories.push({ id: category.id, name: category.name });
+  }
+}
+
 const sourceFiles = readdirSync(path.join(ROOT, 'sources'))
   .filter((name) => name.endsWith('.json'))
   .sort();
@@ -75,6 +92,9 @@ for (const filename of sourceFiles) {
   if (!character?.id) throw new Error(`${filename}: 缺少 character.id`);
   if (seenCharacters.has(character.id)) throw new Error(`人物 id 重复：${character.id}`);
   seenCharacters.add(character.id);
+  if (character.category !== undefined && !categoryIds.has(character.category)) {
+    throw new Error(`${filename}: 人物 ${character.id} 引用了不存在的大类：${character.category}`);
+  }
 
   if (character.cover) {
     const coverPath = character.cover;
@@ -144,6 +164,7 @@ const catalog = {
   schema: 1,
   title: '2D 形象模型拓展库',
   updatedAt: release.catalogUpdatedAt || new Date().toISOString(),
+  ...(categories.length ? { categories } : {}),
   characters,
 };
 

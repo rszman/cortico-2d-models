@@ -9,6 +9,7 @@
 - 扩展默认读取：
   `https://github.com/rszman/cortico-2d-models/releases/latest/download/catalog.json`
 - 目前首个模型：**疯狂米塔 / Crazy Mita**（Q 版 2D，主包 `figure.id = crazy-mita`，版本 `1.5.0`）
+  - 所属大类：**米塔 / Mita**（`categories/` 定义；新版扩展在左侧栏用大类名分组，下面直接列出同类人物）
   - 服装/形态分支：**伪装 / Disguise**（主包内分支，不是单独下载项）
   - 1.4.0 起正面站姿的双马尾带每侧 7 节局部骨架；坐姿、睡觉和 3/4 走路仍是原完整静态图
   - 1.5.0 起正面站姿每侧手臂有肩、肘、腕 3 节局部骨骼；招手改用专用手绘帧，手臂会真正抬起并摆手，肩口由帧内衔接覆盖
@@ -23,6 +24,7 @@ catalog.json              发布用目录（由 tools/build-catalog.mjs 生成�
 catalog.schema.json       目录 JSON Schema
 release.json              当前 Release 标签、下载基址与目录更新时间
 release-assets.json       当前 Release 应上传的资产清单（生成）
+categories/               大类定义（例如 mita.json）
 sources/                  每个角色一个源配置
 packs/                    各 2D 主包 zip
 media/                    人物封面与分支预览
@@ -37,6 +39,7 @@ tools/build-catalog.mjs   生成 catalog.json 和 release-assets.json
 
 1. 将主包 zip 放进 `packs/`，将封面和分支预览放进 `media/`。
 2. 在 `sources/` 中新增或修改角色 JSON。关键字段：
+   - `character.category`：所属大类的 id，必须对应 `categories/` 里的一个文件；可选。`categories/` 中每个文件定义一个大类，例如 `{"id":"mita","name":{"zh":"米塔","en":"Mita"}}`。扩展 0.2.0 起左侧栏按大类标题分组列出人物；旧版扩展会忽略这两个可选字段，仍能正常读取目录。
    - `character.cover`、`character.poster`、`model.figure.pack`、`branch.preview`：相对仓库根目录的路径。`poster` 是可选的介绍页大幅海报，推荐 10:7 比例；不设置时扩展回退到 `cover`。
    - `model.figure.id` / `version`：必须与主包内 `figure.json` 一致。
    - `model.figure.changelog`：按版本保存更新说明；扩展会展示当前版本说明。
