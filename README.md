@@ -8,10 +8,12 @@
 
 - 扩展默认读取：
   `https://github.com/rszman/cortico-2d-models/releases/latest/download/catalog.json`
-- 目前首个模型：**疯狂米塔 / Crazy Mita**（Q 版 2D，主包 `figure.id = crazy-mita`，版本 `1.3.2`）
+- 目前首个模型：**疯狂米塔 / Crazy Mita**（Q 版 2D，主包 `figure.id = crazy-mita`，版本 `1.4.0`）
   - 服装/形态分支：**伪装 / Disguise**（主包内分支，不是单独下载项）
+  - 1.4.0 起正面站姿的双马尾带每侧 7 节局部骨架；坐姿、睡觉和 3/4 走路仍是原完整静态图
   - 主包下载后由「2D 形象模型拓展库」校验 SHA-256 并安装到 Coopanion 的 `figures` 目录
   - 安装后请在 Coopanion 的「装扮」里手动选择形象和分支
+  - 形象包本身没有 Windows 专用代码；Linux 用户需使用支持 Windows/Linux 的「2D 形象模型拓展库」0.1.5 或更新版本
 
 ## 目录结构 / Layout
 
