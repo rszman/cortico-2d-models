@@ -8,12 +8,12 @@
 
 - 扩展默认读取：
   `https://github.com/rszman/cortico-2d-models/releases/latest/download/catalog.json`
-- 当前模型：**疯狂米塔 / Crazy Mita**（Q 版 2D，主包 `figure.id = crazy-mita`，版本 `1.5.0`）与 **善良米塔 / Kind Mita**（Q 版 2D，主包 `figure.id = kind-mita`，版本 `1.0.0`）
+- 当前模型：**疯狂米塔 / Crazy Mita**（Q 版 2D，主包 `figure.id = crazy-mita`，版本 `2.0.0`）与 **善良米塔 / Kind Mita**（Q 版 2D，主包 `figure.id = kind-mita`，版本 `1.0.0`）
   - 所属大类：**米塔 / Mita**（`categories/` 定义；新版扩展在左侧栏用大类名分组，下面直接列出同类人物）
   - **疯狂米塔 / Crazy Mita**
     - 服装/形态分支：**伪装 / Disguise**（主包内分支，不是单独下载项）
-    - 1.4.0 起正面站姿的双马尾带每侧 7 节局部骨架；坐姿、睡觉和 3/4 走路仍是原完整静态图
-    - 1.5.0 起正面站姿每侧手臂有肩、肘、腕 3 节局部骨骼；招手改用专用手绘帧，手臂会真正抬起并摆手，肩口由帧内衔接覆盖
+    - 2.0.0 起为 2D 分层骨架（20 个表情、18 个动作、38 个词）：站立时刘海、后发、双马尾、眉/眼/口、躯干、裙、腿、鞋和双臂为独立图层，带骨架变形与弹簧物理；坐姿静止使用完整原画坐姿身体并叠加实时头部；坐姿挥手为四张完整坐姿挥手掌帧；站立姿态与站立挥手保留专用手绘帧。基于 Coopanion 0.2.30 测试，建议使用 0.2.30 或更新版本。
+    - 2.0.0 配套的 Coopanion「表情与动作」快捷面板（右侧笑脸按钮，表情 20 / 动作 18）作为单独的 UI 补丁 `coopanion-emote-panel-2.0.0.zip` 提供，仅适用于 Coopanion 0.2.30，不随 figure 主包分发。
   - **善良米塔 / Kind Mita**
     - 服装/形态分支：**日常 / Everyday**（主包内分支，不是单独下载项，目前只有这一套服装）
     - 11 种表情；正面站姿长发左右各 8 节局部骨骼、中等幅度摆动；每侧手臂有肩、肘、腕 3 节局部骨骼，招手使用专用手绘帧
@@ -22,7 +22,7 @@
   - 安装后请在 Coopanion 的「装扮」里手动选择形象和分支
   - 形象包本身没有平台专用运行时代码；Linux 用户需使用支持 Windows/Linux 的「2D 形象模型拓展库」0.1.5 或更新版本，macOS 用户需使用支持 macOS 的「2D 形象模型拓展库」0.2.1 或更新版本
   - 「米塔」大类分组由模型目录与新版扩展共同提供；旧版扩展会忽略新增字段，仍然平铺读取目录
-  - 当前目录发布标签：`v1.6.0`
+  - 当前目录发布标签：`v2.0.0`
 
 ## 目录结构 / Layout
 
@@ -60,10 +60,14 @@ tools/build-catalog.mjs   生成 catalog.json 和 release-assets.json
    ```
 
    会生成 `catalog.json` 和 `release-assets.json`。目录会自动生成 `figure.mirrors`、`coverMirrors`、`previewMirrors`：主地址仍是 GitHub Release 资产，备用地址包括 `ghproxy.net`、jsDelivr 和 raw.githubusercontent.com。下载主包仍会校验 SHA-256。
-5. 创建同名 GitHub Release（例如 `v1.5.0`），上传 `release-assets.json` 里列出的全部资产，包括 `catalog.json`、主包 zip 和预览图。
+5. 创建同名 GitHub Release（例如 `v2.0.0`），上传 `release-assets.json` 里列出的全部资产，包括 `catalog.json`、主包 zip 和预览图。2.0.0 起 Release 还会附带 `.release/` 下的 UI 补丁、更新预告图与更新公告等额外附件；它们不在 `release-assets.json` 中，但应一并上传。
 6. 扩展默认读取 `releases/latest/download/catalog.json`；主地址连不上时会尝试备用目录镜像，发布新 Release 后可在扩展里「刷新目录」。扩展版本与模型版本相互独立。
 
 > GitHub 直连在中国网络环境里可能不稳定。备用镜像来自第三方服务；主包下载始终校验 SHA-256，预览图只影响界面展示。扩展 0.1.7 起，已知角色的预览图会优先使用随扩展打包或本地缓存的版本；只有未缓存且网络不可用时才退回文字占位图。
+
+## 可选 UI 补丁 / Optional UI patch
+
+2.0.0 Release additionally provides `coopanion-emote-panel-2.0.0.zip`, a Coopanion 0.2.30 desktop-pet frontend patch that adds a right-side smile button and a two-tab panel (20 expressions / 18 actions). It modifies four local frontend files, includes install/uninstall scripts and is distributed under AGPL-3.0-or-later (upstream: Pal-AI-Lab/Coopanion). It is not part of any figure pack and does not affect installations that skip it.
 
 ## 许可证与声明 / Licenses and notices
 

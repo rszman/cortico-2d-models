@@ -1,38 +1,38 @@
 {
   "repository": "rszman/cortico-2d-models",
-  "releaseTag": "v1.6.0",
-  "baseUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/",
-  "catalogUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/catalog.json",
+  "releaseTag": "v2.0.0",
+  "baseUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v2.0.0/",
+  "catalogUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v2.0.0/catalog.json",
   "assets": [
     {
       "assetName": "catalog.json",
       "path": "catalog.json",
-      "bytes": 15904,
-      "sha256": "f9ddaaf2694b8abaf1e1e9963607b79860721c92d511668ffd6c5aa5cab31a00"
+      "bytes": 17541,
+      "sha256": "efe375c706b2e0b07f62d25517014e6b02a972813303e935fb79a53b942ea117"
     },
     {
-      "assetName": "crazy-mita-1.5.0.zip",
-      "path": "packs/crazy-mita-1.5.0.zip",
-      "bytes": 8094512,
-      "sha256": "7f4cc771beffa6e18fb60744904a402785076d9d8bf1cfdbd13ab1b8f4f15453"
+      "assetName": "crazy-mita-2.0.0.zip",
+      "path": "packs/crazy-mita-2.0.0.zip",
+      "bytes": 7525102,
+      "sha256": "fec70849bd27dd7e6eea843ac861ceb375746f94521dfb2396a55169c05b7685"
     },
     {
       "assetName": "crazy-mita-cover.png",
       "path": "media/crazy-mita/cover.png",
-      "bytes": 42531,
-      "sha256": "9fbd773287fb9243008b5d7dfb1d303a5e618db1cabaed94b05ea684256fa1e1"
+      "bytes": 42522,
+      "sha256": "c418167e31bd5d34c86a704ef659de3737ba5fe107cc59d3369e9138e547d964"
     },
     {
       "assetName": "crazy-mita-disguise-preview.png",
       "path": "media/crazy-mita/branch-form-disguise.png",
-      "bytes": 637654,
-      "sha256": "db4a0c65b52682339b18fe7eb3df6bb19b5c837c4a84d09409f0d3cf8f5c4376"
+      "bytes": 637905,
+      "sha256": "85f30632204768a2f0747afa06d3ad39b6a44926f8ba776310c2b34f4c4d02c3"
     },
     {
       "assetName": "crazy-mita-poster.png",
       "path": "media/crazy-mita/poster.png",
-      "bytes": 1012776,
-      "sha256": "614f73b779dbc1b042b1f5f7a60195c143abfb3da8ab85b00625334f9d956295"
+      "bytes": 937357,
+      "sha256": "269dc50bc3ec0d6e1dd7097e79642e2d9d34678723c1652860480359e633de3a"
     },
     {
       "assetName": "kind-mita-1.0.0.zip",

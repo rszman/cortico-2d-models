@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "title": "2D 形象模型拓展库",
-  "updatedAt": "2026-12-20T11:52:00.000Z",
+  "updatedAt": "2026-12-23T15:31:42.000Z",
   "categories": [
     {
       "id": "mita",
@@ -25,12 +25,12 @@
         "ko": "크레이지 미타"
       },
       "description": {
-        "zh": "《MiSide》中疯狂米塔的 Q 版 2D 形象（伪装形态）：深靛蓝长低双马尾，橙色发箍和两枚橙色发夹，淡蓝色发圈，蓝紫色大眼睛；橘红色露肩短毛衣，白色领边与袖口条纹，红色颈环，蓝色百褶短裙，橘红色过膝袜，蓝色玛丽珍鞋。平时笑得甜美，却藏着病娇的狂气，会露出尖牙疯笑；会坐到地上休息，也会闭眼打盹。正面站着时，双马尾会轻轻摆动；招手时会真正抬起手臂并摆手。",
-        "en": "a chibi 2D form of Crazy Mita from MiSide (disguised form): long low dark-indigo twintails, an orange headband, two orange hairpins, pale-blue scrunchies and large violet-blue eyes; a terracotta off-the-shoulder cropped sweater with white neckline and cuff stripes, a red choker, a blue pleated mini skirt, terracotta thigh-highs and blue Mary Janes. She usually smiles sweetly, but hides a yandere madness and can break into a wide-eyed fanged grin; she can sit down on the ground to rest or doze off with her eyes closed. While she stands facing forward, her twintails sway gently; when waving, she really raises her arm and waves."
+        "zh": "《MiSide》中疯狂米塔的 Q 版 2D 分层骨架形象（伪装形态）：深靛蓝长低双马尾、橙色发箍和两枚橙色发夹、淡蓝色发圈、蓝紫色大眼睛；橘红色露肩短毛衣（白色领边与袖口条纹）、红色颈环、蓝色百褶短裙、橘红色过膝袜、蓝色玛丽珍鞋。站立时刘海、后发、双马尾、眉毛、眼睛、嘴巴、躯干、裙、腿、鞋与双臂为可独立组合的图层；坐姿使用完整原画身体并叠加实时头部，坐姿挥手使用四张完整坐姿挥手掌帧。",
+        "en": "A chibi 2D layered-rig form of Crazy Mita from MiSide (disguised form): long low dark-indigo twintails, an orange headband, two orange hairpins, pale-blue scrunchies and large violet-blue eyes; a terracotta off-the-shoulder cropped sweater with white neckline and cuff stripes, a red choker, a blue pleated mini skirt, terracotta thigh-highs and blue Mary Janes. While standing, fringe, back hair, twintails, eyebrows, eyes, mouth, torso, skirt, legs, shoes and both arms are independently combined layers; seated rest uses a complete painted sitting body with a live head overlay, and the seated wave uses four complete seated wave frames."
       },
       "category": "mita",
-      "cover": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/crazy-mita-cover.png",
-      "poster": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/crazy-mita-poster.png",
+      "cover": "https://github.com/rszman/cortico-2d-models/releases/download/v2.0.0/crazy-mita-cover.png",
+      "poster": "https://github.com/rszman/cortico-2d-models/releases/download/v2.0.0/crazy-mita-poster.png",
       "models": [
         {
           "id": "standard-2d",
@@ -39,21 +39,29 @@
             "en": "Chibi 2D Main Pack"
           },
           "description": {
-            "zh": "一个 Q 版 2D 主包，包含「伪装」形态；多个表情和动作随主包一起提供。1.4.0 起正面站姿的双马尾会用局部骨架摆动；1.5.0 起每侧手臂有肩、肘、腕 3 节局部骨骼，招手改用专用手绘帧，真正抬起手臂并摆手。下载后在「装扮」里选择。",
-            "en": "One chibi 2D main pack with the Disguise form. Expressions and animations are included; since 1.4.0 the twintails sway on a local skeleton while standing, and since 1.5.0 each arm has three local bones (shoulder, elbow, wrist) while the wave really raises and waves the arm using dedicated painted frames. Select it in Dressing after installing."
+            "zh": "一个 Q 版 2D 分层骨架主包，包含「伪装」形态。2.0.0 起站立采用分层骨架，可自由组合眉/眼/口，并带骨架与弹簧物理；坐姿使用完整原画身体与实时头部，坐姿挥手使用四张完整坐姿帧；共 20 个表情、18 个动作、38 个词。下载后在「装扮」里选择。",
+            "en": "One chibi 2D layered-rig main pack with the Disguise form. Since 2.0.0 the standing pose is layered, with freely combined brows/eyes/mouth, skeletal deformation and spring physics; seated rest uses a complete painted body with a live head, and the seated wave uses four complete seated frames. 20 expressions, 18 motions, 38 words. Select it in Dressing after installing."
           },
           "figure": {
             "id": "crazy-mita",
-            "version": "1.5.0",
-            "archive": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/crazy-mita-1.5.0.zip",
+            "version": "2.0.0",
+            "archive": "https://github.com/rszman/cortico-2d-models/releases/download/v2.0.0/crazy-mita-2.0.0.zip",
             "mirrors": [
-              "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/crazy-mita-1.5.0.zip",
-              "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/packs/crazy-mita-1.5.0.zip",
-              "https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/crazy-mita-1.5.0.zip"
+              "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/crazy-mita-2.0.0.zip",
+              "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/packs/crazy-mita-2.0.0.zip",
+              "https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/crazy-mita-2.0.0.zip"
             ],
-            "sha256": "7f4cc771beffa6e18fb60744904a402785076d9d8bf1cfdbd13ab1b8f4f15453",
-            "bytes": 8094512,
+            "sha256": "fec70849bd27dd7e6eea843ac861ceb375746f94521dfb2396a55169c05b7685",
+            "bytes": 7525102,
             "changelog": [
+              {
+                "version": "2.0.0",
+                "date": "2026-12-23",
+                "notes": {
+                  "zh": "全面升级为 2D 分层骨架：站立刘海、后发、双马尾、眉/眼/口、躯干、裙、腿、鞋与双臂为独立图层；头、腰颈、肩肘腕、髋膝踝、刘海、后发、双马尾与裙摆由骨架变形，刘海、后发、双马尾与裙摆带弹簧物理。坐姿静止改用完整原画身体叠加实时头部与头发；坐姿挥手使用四张完整坐姿挥手掌帧，不再叠加站姿部件。共 20 个表情、18 个动作、38 个词；站立姿态与站立挥手保留原版专用手绘帧。",
+                  "en": "Full upgrade to a layered 2D rig: while standing, fringe, back hair, twintails, brows/eyes/mouth, torso, skirt, legs, shoes and both arms are independent layers; head, waist/neck, shoulders/elbows/wrists, hips/knees/ankles, fringe, back hair, twintails and skirt deform with the rig, and the fringe, back hair, twintails and skirt have spring physics. Seated rest now uses a complete original sitting body with a live head/hair overlay, and the seated wave uses four complete sitting wave frames instead of overlaid standing parts. 20 expressions, 18 motions, 38 words; the standing pose and standing wave keep their original dedicated painted frames."
+                }
+              },
               {
                 "version": "1.5.0",
                 "date": "2026-12-20",
@@ -92,7 +100,7 @@
                 "name": "Pal-AI-Lab / Coopanion"
               },
               {
-                "role": "Q 版美术、表情与适配",
+                "role": "2D 美术、表情合成与分层骨架",
                 "name": "DeepSeek Harness"
               }
             ],
@@ -104,8 +112,8 @@
               "ko": "크레이지 미타"
             },
             "description": {
-              "zh": "《MiSide》中疯狂米塔的 Q 版 2D 形象（伪装形态）主包。",
-              "en": "Chibi 2D Crazy Mita from MiSide, in the disguised form."
+              "zh": "《MiSide》中疯狂米塔的 Q 版 2D 分层骨架形象（伪装形态）主包。",
+              "en": "Chibi 2D layered-rig Crazy Mita from MiSide, in the disguised form."
             }
           },
           "branches": [
@@ -119,10 +127,10 @@
                 "ko": "위장"
               },
               "description": {
-                "zh": "日常的橘红露肩毛衣与蓝色百褶裙造型。",
-                "en": "The everyday terracotta off-the-shoulder sweater and blue pleated skirt look."
+                "zh": "日常的橘红露肩毛衣与蓝色百褶裙造型；2.0.0 起使用分层骨架与完整坐姿挥手帧。",
+                "en": "The everyday terracotta off-the-shoulder sweater and blue pleated skirt look; since 2.0.0 with the layered rig and complete seated wave frames."
               },
-              "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/crazy-mita-disguise-preview.png",
+              "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v2.0.0/crazy-mita-disguise-preview.png",
               "previewMirrors": [
                 "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/crazy-mita/branch-form-disguise.png",
                 "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/media/crazy-mita/branch-form-disguise.png",
@@ -159,8 +167,8 @@
         "en": "A chibi 2D form of Kind Mita from MiSide (everyday outfit): long straight blue-violet hair past her waist, two orange-red hairpins on one side of her bangs, and large violet eyes; a red off-the-shoulder cropped long-sleeve sweater, a red choker, a blue pleated mini skirt with two white stripes near the hem, red thigh-high stockings and blue Mary Janes. She is gentle, serious, thoughtful and occasionally playful; she can sit down on the ground to rest or doze off with her eyes closed. While she stands facing forward, her long hair is split into two chains and sways with a moderate amplitude; when waving, she really raises her arm and waves."
       },
       "category": "mita",
-      "cover": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/kind-mita-cover.png",
-      "poster": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/kind-mita-poster.png",
+      "cover": "https://github.com/rszman/cortico-2d-models/releases/download/v2.0.0/kind-mita-cover.png",
+      "poster": "https://github.com/rszman/cortico-2d-models/releases/download/v2.0.0/kind-mita-poster.png",
       "models": [
         {
           "id": "standard-2d",
@@ -175,7 +183,7 @@
           "figure": {
             "id": "kind-mita",
             "version": "1.0.0",
-            "archive": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/kind-mita-1.0.0.zip",
+            "archive": "https://github.com/rszman/cortico-2d-models/releases/download/v2.0.0/kind-mita-1.0.0.zip",
             "mirrors": [
               "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/kind-mita-1.0.0.zip",
               "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/packs/kind-mita-1.0.0.zip",
@@ -236,7 +244,7 @@
                 "zh": "红色露肩短毛衣、红色颈环、蓝色百褶短裙、红色过膝袜与蓝色玛丽珍鞋的日常造型。",
                 "en": "The everyday red off-the-shoulder cropped sweater, red choker, blue pleated skirt, red thigh-highs and blue Mary Janes look."
               },
-              "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v1.6.0/kind-mita-daily-preview.png",
+              "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v2.0.0/kind-mita-daily-preview.png",
               "previewMirrors": [
                 "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/kind-mita/branch-form-daily.png",
                 "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/media/kind-mita/branch-form-daily.png",
