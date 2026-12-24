@@ -9,8 +9,8 @@
       "ko": "크레이지 미타"
     },
     "description": {
-      "zh": "《MiSide》中疯狂米塔的 Q 版 2D 分层骨架形象（伪装形态）：深靛蓝长低双马尾、橙色发箍和两枚橙色发夹、淡蓝色发圈、蓝紫色大眼睛；橘红色露肩短毛衣（白色领边与袖口条纹）、红色颈环、蓝色百褶短裙、橘红色过膝袜、蓝色玛丽珍鞋。站立时刘海、后发、双马尾、眉毛、眼睛、嘴巴、躯干、裙、腿、鞋与双臂为可独立组合的图层；坐姿使用完整原画身体并叠加实时头部，坐姿挥手使用四张完整坐姿挥手掌帧。",
-      "en": "A chibi 2D layered-rig form of Crazy Mita from MiSide (disguised form): long low dark-indigo twintails, an orange headband, two orange hairpins, pale-blue scrunchies and large violet-blue eyes; a terracotta off-the-shoulder cropped sweater with white neckline and cuff stripes, a red choker, a blue pleated mini skirt, terracotta thigh-highs and blue Mary Janes. While standing, fringe, back hair, twintails, eyebrows, eyes, mouth, torso, skirt, legs, shoes and both arms are independently combined layers; seated rest uses a complete painted sitting body with a live head overlay, and the seated wave uses four complete seated wave frames."
+      "zh": "《MiSide》中的疯狂米塔 Q 版 2D 分层骨架形象：包含「伪装」与「圣诞」两种形态。站立时刘海、后发、双马尾、眉/眼/口、躯干、裙、腿、鞋与双臂为独立图层，头部、腰颈、肩肘腕、髋膝踝以及头发与裙摆由骨架变形；坐姿使用完整原画身体并叠加实时头部。20 个表情、17 个动作、37 个词，不含挥手。",
+      "en": "A chibi 2D layered-rig Crazy Mita from MiSide with Disguise and Santa outfits. While standing, fringe, back hair, twintails, brows/eyes/mouth, torso, skirt, legs, shoes and both arms are independent layers; head, waist/neck, shoulders/elbows/wrists, hips/knees/ankles, hair and skirt deform with the rig. Seated rest uses a complete painted body with a live head/hair overlay. 20 expressions, 17 motions and 37 words, no wave."
     },
     "category": "mita",
     "cover": "media/crazy-mita/cover.png",
@@ -23,16 +23,24 @@
           "en": "Chibi 2D Main Pack"
         },
         "description": {
-          "zh": "一个 Q 版 2D 分层骨架主包，包含「伪装」形态。2.0.0 起站立采用分层骨架，可自由组合眉/眼/口，并带骨架与弹簧物理；坐姿使用完整原画身体与实时头部，坐姿挥手使用四张完整坐姿帧；共 20 个表情、18 个动作、38 个词。下载后在「装扮」里选择。",
-          "en": "One chibi 2D layered-rig main pack with the Disguise form. Since 2.0.0 the standing pose is layered, with freely combined brows/eyes/mouth, skeletal deformation and spring physics; seated rest uses a complete painted body with a live head, and the seated wave uses four complete seated frames. 20 expressions, 18 motions, 38 words. Select it in Dressing after installing."
+          "zh": "一个 Q 版 2D 分层骨架主包，包含「伪装」与「圣诞」两种形态。站立/坐姿的表情与动作由实时头部分层驱动；坐姿使用完整原画身体并叠加实时头部。2.2.0 补全圣诞帽顶部，修复站姿与坐姿的颈部、项圈和服装错位。20 个表情、17 个动作、37 个词。",
+          "en": "One chibi 2D layered-rig main pack with Disguise and Santa outfits. Expressions and actions are driven by the live head rig in both standing and sitting poses; seated rest uses a complete painted body with a live head/hair overlay. 2.2.0 restores the missing hat top and fixes standing/seated neck, choker and clothing alignment. 20 expressions, 17 motions and 37 words."
         },
         "figure": {
           "id": "crazy-mita",
-          "version": "2.0.0",
-          "pack": "packs/crazy-mita-2.0.0.zip",
-          "archiveAsset": "crazy-mita-2.0.0.zip",
+          "version": "2.2.0",
+          "pack": "packs/crazy-mita-2.2.0.zip",
+          "archiveAsset": "crazy-mita-2.2.0.zip",
           "mirrors": [],
           "changelog": [
+            {
+              "version": "2.2.0",
+              "date": "2026-12-25",
+              "notes": {
+                "zh": "补全圣诞帽顶部 22px；补回站姿/坐姿颈部皮肤与红色铃铛项圈；站姿头部下移 7px，坐姿保持原坐姿头部高度；修复颈部贴片导致的服装错位；保持 20 个表情、17 个动作、37 个词，不含挥手。",
+                "en": "Restores the missing 22px top of the Santa hat, adds neck skin and the red bell choker to both standing and seated poses, shifts the standing head down 7px while keeping the original seated head height, removes neck-patch clothing misalignment, and keeps 20 expressions, 17 motions and 37 words with no wave."
+              }
+            },
             {
               "version": "2.0.0",
               "date": "2026-12-23",
@@ -106,8 +114,8 @@
               "ko": "위장"
             },
             "description": {
-              "zh": "日常的橘红露肩毛衣与蓝色百褶裙造型；2.0.0 起使用分层骨架与完整坐姿挥手帧。",
-              "en": "The everyday terracotta off-the-shoulder sweater and blue pleated skirt look; since 2.0.0 with the layered rig and complete seated wave frames."
+              "zh": "日常的橘红露肩毛衣与蓝色百褶裙造型；2.0.0 起使用分层骨架和完整坐姿头颈；不含挥手动作。",
+              "en": "The everyday terracotta off-the-shoulder sweater and blue pleated skirt look; since 2.0.0 with the layered rig and complete seated head/neck; no wave action."
             },
             "preview": "media/crazy-mita/branch-form-disguise.png",
             "axis": "form",
