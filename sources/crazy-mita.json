@@ -23,16 +23,24 @@
           "en": "Chibi 2D Main Pack"
         },
         "description": {
-          "zh": "一个 Q 版 2D 分层骨架主包，包含「伪装」与「圣诞」两种形态。站立/坐姿的表情与动作由实时头部分层驱动；坐姿使用完整原画身体并叠加实时头部。2.2.0 补全圣诞帽顶部，修复站姿与坐姿的颈部、项圈和服装错位。20 个表情、17 个动作、37 个词。",
-          "en": "One chibi 2D layered-rig main pack with Disguise and Santa outfits. Expressions and actions are driven by the live head rig in both standing and sitting poses; seated rest uses a complete painted body with a live head/hair overlay. 2.2.0 restores the missing hat top and fixes standing/seated neck, choker and clothing alignment. 20 expressions, 17 motions and 37 words."
+          "zh": "一个 Q 版 2D 分层骨架主包，包含「伪装」与「圣诞」两种形态。站立/坐姿的表情与动作由实时头部分层驱动；坐姿使用完整原画身体并叠加实时头部。2.2.2 补回站立伪装鞋口内的橙色袜面；2.2.0 补全圣诞帽顶部，修复站姿与坐姿的颈部、项圈和服装错位。20 个表情、17 个动作、37 个词。",
+          "en": "One chibi 2D layered-rig main pack with Disguise and Santa outfits. Expressions and actions are driven by the live head rig in both standing and sitting poses; seated rest uses a complete painted body with a live head/hair overlay. 2.2.2 restores the orange sock inside the standing Mary Jane openings; 2.2.0 restores the missing hat top and fixes standing/seated neck, choker and clothing alignment. 20 expressions, 17 motions and 37 words."
         },
         "figure": {
           "id": "crazy-mita",
-          "version": "2.2.0",
-          "pack": "packs/crazy-mita-2.2.0.zip",
-          "archiveAsset": "crazy-mita-2.2.0.zip",
+          "version": "2.2.2",
+          "pack": "packs/crazy-mita-2.2.2.zip",
+          "archiveAsset": "crazy-mita-2.2.2.zip",
           "mirrors": [],
           "changelog": [
+            {
+              "version": "2.2.2",
+              "date": "2026-12-28",
+              "notes": {
+                "zh": "补回站立伪装鞋口内的橙色袜面，与坐姿鞋层保持一致；修复两只站立鞋口透出背景的问题。同步修正包内 README 的形态、下载版本和快捷面板说明。保持 20 个表情、17 个动作、37 个词，不含挥手。",
+                "en": "Restores the orange sock under the standing Mary Jane openings, matching the seated shoe layers and fixing the transparent holes. Updates the bundled README's outfit, download-version and emote-panel notes. Keeps 20 expressions, 17 motions and 37 words with no wave."
+              }
+            },
             {
               "version": "2.2.0",
               "date": "2026-12-25",
@@ -99,8 +107,8 @@
             "ko": "크레이지 미타"
           },
           "description": {
-            "zh": "《MiSide》中疯狂米塔的 Q 版 2D 分层骨架形象主包，包含伪装与圣诞服装两种形态。",
-            "en": "Chibi 2D layered-rig Crazy Mita from MiSide, with Disguise and Santa outfits."
+            "zh": "《MiSide》中疯狂米塔的 Q 版 2D 分层骨架形象主包，包含伪装与圣诞服装两种形态。2.2.2 补回站立伪装鞋口袜面。",
+            "en": "Chibi 2D layered-rig Crazy Mita from MiSide, with Disguise and Santa outfits. 2.2.2 restores the standing shoe sock layer."
           }
         },
         "branches": [

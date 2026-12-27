@@ -1,8 +1,8 @@
 {
   "repository": "rszman/cortico-2d-models",
-  "releaseTag": "v2.2.1",
-  "baseUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/",
+  "releaseTag": "v2.2.2",
+  "baseUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.2/",
   "defaultBranch": "main",
-  "catalogUpdatedAt": "2026-12-27T12:21:03.552Z",
+  "catalogUpdatedAt": "2026-12-27T17:01:51.319Z",
   "extensionCatalogUrl": "https://github.com/rszman/cortico-2d-models/releases/latest/download/catalog.json"
 }

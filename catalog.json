@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "title": "2D 形象模型拓展库",
-  "updatedAt": "2026-12-27T12:21:03.552Z",
+  "updatedAt": "2026-12-27T17:01:51.319Z",
   "categories": [
     {
       "id": "mita",
@@ -29,8 +29,8 @@
         "en": "A chibi 2D layered-rig Crazy Mita from MiSide with Disguise and Santa outfits. While standing, fringe, back hair, twintails, brows/eyes/mouth, torso, skirt, legs, shoes and both arms are independent layers; head, waist/neck, shoulders/elbows/wrists, hips/knees/ankles, hair and skirt deform with the rig. Seated rest uses a complete painted body with a live head/hair overlay. 20 expressions, 17 motions and 37 words, no wave."
       },
       "category": "mita",
-      "cover": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/crazy-mita-cover.png",
-      "poster": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/crazy-mita-poster.png",
+      "cover": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.2/crazy-mita-cover.png",
+      "poster": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.2/crazy-mita-poster.png",
       "models": [
         {
           "id": "standard-2d",
@@ -39,21 +39,29 @@
             "en": "Chibi 2D Main Pack"
           },
           "description": {
-            "zh": "一个 Q 版 2D 分层骨架主包，包含「伪装」与「圣诞」两种形态。站立/坐姿的表情与动作由实时头部分层驱动；坐姿使用完整原画身体并叠加实时头部。2.2.0 补全圣诞帽顶部，修复站姿与坐姿的颈部、项圈和服装错位。20 个表情、17 个动作、37 个词。",
-            "en": "One chibi 2D layered-rig main pack with Disguise and Santa outfits. Expressions and actions are driven by the live head rig in both standing and sitting poses; seated rest uses a complete painted body with a live head/hair overlay. 2.2.0 restores the missing hat top and fixes standing/seated neck, choker and clothing alignment. 20 expressions, 17 motions and 37 words."
+            "zh": "一个 Q 版 2D 分层骨架主包，包含「伪装」与「圣诞」两种形态。站立/坐姿的表情与动作由实时头部分层驱动；坐姿使用完整原画身体并叠加实时头部。2.2.2 补回站立伪装鞋口内的橙色袜面；2.2.0 补全圣诞帽顶部，修复站姿与坐姿的颈部、项圈和服装错位。20 个表情、17 个动作、37 个词。",
+            "en": "One chibi 2D layered-rig main pack with Disguise and Santa outfits. Expressions and actions are driven by the live head rig in both standing and sitting poses; seated rest uses a complete painted body with a live head/hair overlay. 2.2.2 restores the orange sock inside the standing Mary Jane openings; 2.2.0 restores the missing hat top and fixes standing/seated neck, choker and clothing alignment. 20 expressions, 17 motions and 37 words."
           },
           "figure": {
             "id": "crazy-mita",
-            "version": "2.2.0",
-            "archive": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/crazy-mita-2.2.0.zip",
+            "version": "2.2.2",
+            "archive": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.2/crazy-mita-2.2.2.zip",
             "mirrors": [
-              "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/crazy-mita-2.2.0.zip",
-              "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/packs/crazy-mita-2.2.0.zip",
-              "https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/crazy-mita-2.2.0.zip"
+              "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/crazy-mita-2.2.2.zip",
+              "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/packs/crazy-mita-2.2.2.zip",
+              "https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/crazy-mita-2.2.2.zip"
             ],
-            "sha256": "74f92e88d31ae1229db5ada812694da312a6ed8824178dfa912ed721014da07e",
-            "bytes": 21592304,
+            "sha256": "d1694001027919a961d485e14231ff5659fa9763a0ce5cb8e8c14b3c79c816f7",
+            "bytes": 21592452,
             "changelog": [
+              {
+                "version": "2.2.2",
+                "date": "2026-12-28",
+                "notes": {
+                  "zh": "补回站立伪装鞋口内的橙色袜面，与坐姿鞋层保持一致；修复两只站立鞋口透出背景的问题。同步修正包内 README 的形态、下载版本和快捷面板说明。保持 20 个表情、17 个动作、37 个词，不含挥手。",
+                  "en": "Restores the orange sock under the standing Mary Jane openings, matching the seated shoe layers and fixing the transparent holes. Updates the bundled README's outfit, download-version and emote-panel notes. Keeps 20 expressions, 17 motions and 37 words with no wave."
+                }
+              },
               {
                 "version": "2.2.0",
                 "date": "2026-12-25",
@@ -120,8 +128,8 @@
               "ko": "크레이지 미타"
             },
             "description": {
-              "zh": "《MiSide》中疯狂米塔的 Q 版 2D 分层骨架形象主包，包含伪装与圣诞服装两种形态。",
-              "en": "Chibi 2D layered-rig Crazy Mita from MiSide, with Disguise and Santa outfits."
+              "zh": "《MiSide》中疯狂米塔的 Q 版 2D 分层骨架形象主包，包含伪装与圣诞服装两种形态。2.2.2 补回站立伪装鞋口袜面。",
+              "en": "Chibi 2D layered-rig Crazy Mita from MiSide, with Disguise and Santa outfits. 2.2.2 restores the standing shoe sock layer."
             }
           },
           "branches": [
@@ -138,7 +146,7 @@
                 "zh": "日常的橘红露肩毛衣与蓝色百褶裙造型；2.0.0 起使用分层骨架和完整坐姿头颈；不含挥手动作。",
                 "en": "The everyday terracotta off-the-shoulder sweater and blue pleated skirt look; since 2.0.0 with the layered rig and complete seated head/neck; no wave action."
               },
-              "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/crazy-mita-disguise-preview.png",
+              "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.2/crazy-mita-disguise-preview.png",
               "previewMirrors": [
                 "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/crazy-mita/branch-form-disguise.png",
                 "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/media/crazy-mita/branch-form-disguise.png",
@@ -160,7 +168,7 @@
                 "zh": "红白圣诞短裙配白色毛边、绒球、圣诞帽、红手套、金铃项圈和毛边短靴；2.2.0 补全帽顶并修复头颈与服装错位。",
                 "en": "Red-and-white Santa mini dress with white fur trim, pom-poms, Santa hat, red gloves, gold-bell choker and fur-cuffed boots; 2.2.0 restores the hat top and fixes neck and outfit alignment."
               },
-              "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/crazy-mita-santa-preview.png",
+              "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.2/crazy-mita-santa-preview.png",
               "previewMirrors": [
                 "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/crazy-mita/branch-form-santa.png",
                 "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/media/crazy-mita/branch-form-santa.png",
@@ -197,8 +205,8 @@
         "en": "A chibi 2D form of Kind Mita from MiSide (everyday outfit): long straight blue-violet hair past her waist, two orange-red hairpins on one side of her bangs, and large violet eyes; a red off-the-shoulder cropped long-sleeve sweater, a red choker, a blue pleated mini skirt with two white stripes near the hem, red thigh-high stockings and blue Mary Janes. She is gentle, serious, thoughtful and occasionally playful; she can sit down on the ground to rest or doze off with her eyes closed. While she stands facing forward, her long hair is split into two chains and sways with a moderate amplitude; when waving, she really raises her arm and waves."
       },
       "category": "mita",
-      "cover": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/kind-mita-cover.png",
-      "poster": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/kind-mita-poster.png",
+      "cover": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.2/kind-mita-cover.png",
+      "poster": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.2/kind-mita-poster.png",
       "models": [
         {
           "id": "standard-2d",
@@ -213,7 +221,7 @@
           "figure": {
             "id": "kind-mita",
             "version": "1.0.0",
-            "archive": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/kind-mita-1.0.0.zip",
+            "archive": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.2/kind-mita-1.0.0.zip",
             "mirrors": [
               "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/packs/kind-mita-1.0.0.zip",
               "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/packs/kind-mita-1.0.0.zip",
@@ -274,7 +282,7 @@
                 "zh": "红色露肩短毛衣、红色颈环、蓝色百褶短裙、红色过膝袜与蓝色玛丽珍鞋的日常造型。",
                 "en": "The everyday red off-the-shoulder cropped sweater, red choker, blue pleated skirt, red thigh-highs and blue Mary Janes look."
               },
-              "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/kind-mita-daily-preview.png",
+              "preview": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.2/kind-mita-daily-preview.png",
               "previewMirrors": [
                 "https://ghproxy.net/https://raw.githubusercontent.com/rszman/cortico-2d-models/main/media/kind-mita/branch-form-daily.png",
                 "https://cdn.jsdelivr.net/gh/rszman/cortico-2d-models@main/media/kind-mita/branch-form-daily.png",
