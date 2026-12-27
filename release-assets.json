@@ -1,14 +1,14 @@
 {
   "repository": "rszman/cortico-2d-models",
-  "releaseTag": "v2.2.0",
-  "baseUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.0/",
-  "catalogUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.0/catalog.json",
+  "releaseTag": "v2.2.1",
+  "baseUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/",
+  "catalogUrl": "https://github.com/rszman/cortico-2d-models/releases/download/v2.2.1/catalog.json",
   "assets": [
     {
       "assetName": "catalog.json",
       "path": "catalog.json",
-      "bytes": 17972,
-      "sha256": "cc5195d2c3f30f5a6aa10208f122a48d87aa8cb32d64c7e5abe17a4a3aa5251e"
+      "bytes": 19357,
+      "sha256": "31ec4ddf935aac7b32a94ef19158ec9b78adc06eca3d8ec66cc1c36c3b16d10a"
     },
     {
       "assetName": "crazy-mita-2.2.0.zip",
@@ -25,14 +25,20 @@
     {
       "assetName": "crazy-mita-disguise-preview.png",
       "path": "media/crazy-mita/branch-form-disguise.png",
-      "bytes": 637905,
-      "sha256": "85f30632204768a2f0747afa06d3ad39b6a44926f8ba776310c2b34f4c4d02c3"
+      "bytes": 633700,
+      "sha256": "4ef4f61dd8149d9393ece3ae5256912d774e77e332c4b5048936666b449d0505"
     },
     {
       "assetName": "crazy-mita-poster.png",
       "path": "media/crazy-mita/poster.png",
-      "bytes": 937357,
-      "sha256": "269dc50bc3ec0d6e1dd7097e79642e2d9d34678723c1652860480359e633de3a"
+      "bytes": 1597305,
+      "sha256": "7926a85a09ae33e5867ce99f6e6e5e7b3e8b821afc939574466da426f660c15b"
+    },
+    {
+      "assetName": "crazy-mita-santa-preview.png",
+      "path": "media/crazy-mita/branch-form-santa.png",
+      "bytes": 627464,
+      "sha256": "45a5c0675f7f551227ad2d1053707e7154124952e850c02734566f892e0113cd"
     },
     {
       "assetName": "kind-mita-1.0.0.zip",

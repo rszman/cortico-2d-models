@@ -99,8 +99,8 @@
             "ko": "크레이지 미타"
           },
           "description": {
-            "zh": "《MiSide》中疯狂米塔的 Q 版 2D 分层骨架形象（伪装形态）主包。",
-            "en": "Chibi 2D layered-rig Crazy Mita from MiSide, in the disguised form."
+            "zh": "《MiSide》中疯狂米塔的 Q 版 2D 分层骨架形象主包，包含伪装与圣诞服装两种形态。",
+            "en": "Chibi 2D layered-rig Crazy Mita from MiSide, with Disguise and Santa outfits."
           }
         },
         "branches": [
@@ -120,6 +120,23 @@
             "preview": "media/crazy-mita/branch-form-disguise.png",
             "axis": "form",
             "option": "disguise"
+          },
+          {
+            "id": "santa",
+            "name": {
+              "zh": "圣诞服装",
+              "zh-Hant": "聖誕服裝",
+              "en": "Santa Outfit",
+              "ja": "サンタ衣装",
+              "ko": "산타 의상"
+            },
+            "description": {
+              "zh": "红白圣诞短裙配白色毛边、绒球、圣诞帽、红手套、金铃项圈和毛边短靴；2.2.0 补全帽顶并修复头颈与服装错位。",
+              "en": "Red-and-white Santa mini dress with white fur trim, pom-poms, Santa hat, red gloves, gold-bell choker and fur-cuffed boots; 2.2.0 restores the hat top and fixes neck and outfit alignment."
+            },
+            "preview": "media/crazy-mita/branch-form-santa.png",
+            "axis": "form",
+            "option": "santa"
           }
         ]
       }
