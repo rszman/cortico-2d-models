@@ -9,8 +9,8 @@
       "ko": "크레이지 미타"
     },
     "description": {
-      "zh": "《MiSide》中的疯狂米塔 Q 版 2D 分层骨架形象：包含「伪装」与「圣诞」两种形态。站立时刘海、后发、双马尾、眉/眼/口、躯干、裙、腿、鞋与双臂为独立图层，头部、腰颈、肩肘腕、髋膝踝以及头发与裙摆由骨架变形；坐姿使用完整原画身体并叠加实时头部。20 个表情、17 个动作、37 个词，不含挥手。",
-      "en": "A chibi 2D layered-rig Crazy Mita from MiSide with Disguise and Santa outfits. While standing, fringe, back hair, twintails, brows/eyes/mouth, torso, skirt, legs, shoes and both arms are independent layers; head, waist/neck, shoulders/elbows/wrists, hips/knees/ankles, hair and skirt deform with the rig. Seated rest uses a complete painted body with a live head/hair overlay. 20 expressions, 17 motions and 37 words, no wave."
+      "zh": "《MiSide》中的疯狂米塔 Q 版 2D 分层骨架形象：包含「伪装」与「圣诞」两种形态。站立时刘海、后发、双马尾、眉/眼/口、躯干、裙、腿、鞋与双臂为独立图层，头部、腰颈、肩肘腕、髋膝踝以及头发与裙摆由骨架变形；坐姿使用完整原画身体并叠加实时头部。20 个表情、17 个动作、37 个词，不含挥手。 2.3.0 起默认开启鼠标指针视线跟随与轻微头部/颈部跟随。",
+      "en": "A chibi 2D layered-rig Crazy Mita from MiSide with Disguise and Santa outfits. While standing, fringe, back hair, twintails, brows/eyes/mouth, torso, skirt, legs, shoes and both arms are independent layers; head, waist/neck, shoulders/elbows/wrists, hips/knees/ankles, hair and skirt deform with the rig. Seated rest uses a complete painted body with a live head/hair overlay. 20 expressions, 17 motions and 37 words, no wave. Version 2.3.0 adds default-on mouse pointer gaze with subtle head/neck follow."
     },
     "category": "mita",
     "cover": "media/crazy-mita/cover.png",
@@ -23,16 +23,24 @@
           "en": "Chibi 2D Main Pack"
         },
         "description": {
-          "zh": "一个 Q 版 2D 分层骨架主包，包含「伪装」与「圣诞」两种形态。站立/坐姿的表情与动作由实时头部分层驱动；坐姿使用完整原画身体并叠加实时头部。2.2.2 补回站立伪装鞋口内的橙色袜面；2.2.0 补全圣诞帽顶部，修复站姿与坐姿的颈部、项圈和服装错位。20 个表情、17 个动作、37 个词。",
-          "en": "One chibi 2D layered-rig main pack with Disguise and Santa outfits. Expressions and actions are driven by the live head rig in both standing and sitting poses; seated rest uses a complete painted body with a live head/hair overlay. 2.2.2 restores the orange sock inside the standing Mary Jane openings; 2.2.0 restores the missing hat top and fixes standing/seated neck, choker and clothing alignment. 20 expressions, 17 motions and 37 words."
+          "zh": "一个 Q 版 2D 分层骨架主包，包含「伪装」与「圣诞」两种形态。站立/坐姿的表情与动作由实时头部分层驱动；坐姿使用完整原画身体并叠加实时头部。2.3.0 起默认开启鼠标指针视线跟随（6 种可动眼型）与轻微头部/颈部跟随，修复眼睛拆分边缘、头发/脸部轮廓白线、站立脖子与颈环遮挡、右臂贴图注册错位，并消除坐姿头部/后发覆盖接缝。保留 20 个表情、17 个动作、37 个词，不含挥手。",
+          "en": "One chibi 2D layered-rig main pack with Disguise and Santa outfits. Expressions and actions are driven by the live head rig in both standing and sitting poses; seated rest uses a complete painted body with a live head/hair overlay. Starting with 2.3.0, mouse pointer gaze is on by default with six moving eye styles and subtle head/neck follow; eye-split edges, hair/face contour lines, standing neck/choker occlusion, right-arm registration and seated head/back-hair seams are fixed. Keeps 20 expressions, 17 motions and 37 words, no wave."
         },
         "figure": {
           "id": "crazy-mita",
-          "version": "2.2.2",
-          "pack": "packs/crazy-mita-2.2.2.zip",
-          "archiveAsset": "crazy-mita-2.2.2.zip",
+          "version": "2.3.0",
+          "pack": "packs/crazy-mita-2.3.0.zip",
+          "archiveAsset": "crazy-mita-2.3.0.zip",
           "mirrors": [],
           "changelog": [
+            {
+              "version": "2.3.0",
+              "date": "2026-12-29",
+              "notes": {
+                "zh": "新增默认开启的鼠标指针视线跟随：眼睛先看向指针，头部与颈部轻微滞后跟随；支持 6 种可动眼型（平静/眨眼/惊讶/生气/难过/狂气），爱心/害羞/犯困保留原静态贴图。修复视线拆分边缘的浅色断带、站立与坐姿轮廓白线、脖子与颈环遮挡、右臂贴图向左偏 15px；取消 2.2.0 的站姿头下移 7px 与 2.1.3.7 的右臂内收 15px。仍为 20 个表情、17 个动作、37 个词，不含挥手。",
+                "en": "Adds default-on mouse pointer gaze: the eyes glance first and the head/neck follow with a subtle lag; six moving eye styles are supported (neutral/wink/surprised/angry/sad/crazy), while love/shy/sleepy keep their original static eye textures. Fixes pale split-eye edges, standing/seated contour lines, neck/choker occlusion and the right-arm part being 15px too far left; removes the legacy 7px standing head drop and 15px right-arm inward adjustment. Keeps 20 expressions, 17 motions and 37 words, no wave."
+              }
+            },
             {
               "version": "2.2.2",
               "date": "2026-12-28",
@@ -107,8 +115,8 @@
             "ko": "크레이지 미타"
           },
           "description": {
-            "zh": "《MiSide》中疯狂米塔的 Q 版 2D 分层骨架形象主包，包含伪装与圣诞服装两种形态。2.2.2 补回站立伪装鞋口袜面。",
-            "en": "Chibi 2D layered-rig Crazy Mita from MiSide, with Disguise and Santa outfits. 2.2.2 restores the standing shoe sock layer."
+            "zh": "《MiSide》中疯狂米塔的 Q 版 2D 分层骨架形象主包，包含伪装与圣诞服装两种形态。2.3.0 新增鼠标指针视线跟随与头部跟随，并修复轮廓白线、脖子/颈环遮挡和右臂错位。",
+            "en": "Chibi 2D layered-rig Crazy Mita from MiSide, with Disguise and Santa outfits. Version 2.3.0 adds mouse pointer gaze and head follow, and fixes contour lines, neck/choker occlusion and right-arm registration."
           }
         },
         "branches": [
